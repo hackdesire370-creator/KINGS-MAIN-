@@ -1,0 +1,1418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KINGS 24×7 | Tamil Nadu, India, World & Latest News</title>
+  <meta name="description" content="Get the latest and breaking news from India, Tamil Nadu, World, Politics, Business, Sports, Cinema, and Technology. KINGS 24×7 brings you instant news updates 24x7.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="./style.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  
+  <!-- Visually hidden H1 for SEO -->
+  <h1 class="sr-only">KINGS 24×7 Digital News Media Portal</h1>
+
+  <!-- ╔══════════════════════════════════════════════════════════════╗
+       ║  SITE HEADER — Sticky 3-Row Structure                      ║
+       ║  Row 1 │ Logo + Actions                                     ║
+       ║  Row 2 │ Breaking News Ticker                               ║
+       ║  Row 3 │ Main Navigation Bar                                ║
+       ╚══════════════════════════════════════════════════════════════╝ -->
+  <header class="site-header" id="main-navbar">
+
+    <!-- ─── ROW 1: Top Bar ─────────────────────────────────────────── -->
+    <div class="top-bar">
+      <div class="top-bar-inner">
+
+        <!-- Brand Logo — Far Left -->
+        <a href="/" class="brand-logo" id="nav-logo">
+          <span class="logo-kings">KINGS</span>
+          <span class="logo-badge">24<span class="logo-cross">×</span>7</span>
+        </a>
+
+        <!-- Right-Side Actions — Far Right -->
+        <div class="header-actions">
+
+          <!-- Account Dropdown -->
+          <div class="account-dropdown" id="account-dropdown">
+            <button class="btn-outlined user-profile-btn" id="account-btn" aria-haspopup="true" aria-expanded="false" title="Account">
+              <i data-lucide="user"></i>
+              <span class="login-text">Account <span class="dropdown-caret">▼</span></span>
+            </button>
+            <ul class="account-menu" id="account-menu" aria-label="Account menu">
+              <li class="account-menu-item" data-target="/auth">User</li>
+              <li class="account-menu-item" data-target="/admin-login">Admin</li>
+              <li class="account-menu-item" data-target="/super-admin-login">Ultra Super Admin</li>
+            </ul>
+          </div>
+
+          <!-- Notification Bell -->
+          <button class="action-btn notification-bell-btn" id="notification-btn" aria-label="Notifications" title="Notifications">
+            <i data-lucide="bell"></i>
+            <span class="notification-dot"></span>
+          </button>
+
+          <!-- Subscribe — Extreme Right -->
+          <button class="nav-subscribe-btn" id="nav-subscribe-btn" aria-label="Subscribe Premium">
+            <i data-lucide="crown"></i>
+            <span>SUBSCRIBE</span>
+          </button>
+
+          <!-- Mobile Hamburger (hidden on desktop) -->
+          <button class="action-btn mobile-menu-toggle" id="menu-toggle-btn" aria-label="Toggle Menu">
+            <i data-lucide="menu"></i>
+          </button>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── ROW 2: Breaking News Ticker ──────────────────────────── -->
+    <div class="breaking-news-bar" id="breaking-news-section">
+      <div class="ticker-label">
+        <i data-lucide="radio" class="pulse-icon"></i>
+        <span>BREAKING NEWS</span>
+      </div>
+      <div class="ticker-content-wrapper">
+        <div class="ticker-content" id="ticker-text">
+          <span>Chennai Metro Phase 2 Expansion Approved: The project will cover 118.9 km across the city</span>
+          <span class="ticker-bullet">•</span>
+          <span>India Wins Historic Gold in Asian Games Athletics: Clean sweep in 4x400m relay event</span>
+          <span class="ticker-bullet">•</span>
+          <span>New Education Policy Implementation Update: Core subjects to get structural revisions from next term</span>
+          <span class="ticker-bullet">•</span>
+          <span>Tamil Nadu Rains Update: Heavy downpour expected in coastal districts, alert issued for Chennai</span>
+          <span class="ticker-bullet">•</span>
+          <span>Sensex Rises 600 Points as Market Closes Green: Tech and banking shares lead the rally</span>
+        </div>
+      </div>
+      <a href="#" class="view-all-breaking-link" id="view-all-breaking-btn">
+        <span>View All Breaking News</span>
+        <i data-lucide="arrow-right"></i>
+      </a>
+      <button class="ticker-search-btn" id="search-trigger-btn" aria-label="Search News" title="Search News">
+        <i data-lucide="search"></i>
+      </button>
+    </div>
+
+    <!-- ─── ROW 3: Main Navigation Bar ───────────────────────────── -->
+    <nav class="main-nav-bar" id="desktop-nav">
+      <div class="main-nav-inner">
+        <ul class="main-nav-list">
+          <li><a href="#" class="nav-link active" id="nav-home">Home</a></li>
+          <li class="dropdown-item">
+            <a href="#" class="nav-link dropdown-toggle" id="nav-agencypro">Agencypro</a>
+          </li>
+          <li class="dropdown-item">
+            <a href="#" class="nav-link dropdown-toggle" id="nav-casestudies">Case Studies</a>
+
+          </li>
+          <li class="dropdown-item">
+            <a href="#" class="nav-link dropdown-toggle" id="nav-events">Events <i data-lucide="chevron-down"></i></a>
+            <ul class="dropdown-menu-list">
+                              <li><a href="#">Dashboard</a></li>
+                <li><a href="#">Roundtable</a></li>
+                <li><a href="#">Webinar</a></li>
+                <li><a href="#">Kings 24*7 League Members</a></li>
+            </ul>
+          </li>
+          <li class="dropdown-item">
+            <a href="#" class="nav-link dropdown-toggle" id="nav-news">News <i data-lucide="chevron-down"></i></a>
+            <ul class="dropdown-menu-list">
+                              <li><a href="#">Advertising</a></li>
+                <li><a href="#">Marketing</a></li>
+                <li><a href="#">Brands and Content</a></li>
+                <li><a href="#">People Spotting</a></li>
+            </ul>
+          </li>
+          <li class="dropdown-item">
+            <a href="#" class="nav-link dropdown-toggle" id="nav-articles">Articles <i data-lucide="chevron-down"></i></a>
+            <ul class="dropdown-menu-list">
+                              <li><a href="#">Industry Briefs</a></li>
+                <li><a href="#">Interviews</a></li>
+                <li><a href="#">Kings 24*7 Pause</a></li>
+                <li><a href="#">Guest Articles</a></li>
+                <li><a href="#">Marketing Initiative</a></li>
+            </ul>
+          </li>
+          <li class="dropdown-item">
+            <a href="#" class="nav-link dropdown-toggle" id="nav-media">Media <i data-lucide="chevron-down"></i></a>
+            <ul class="dropdown-menu-list">
+                              <li><a href="#">Television</a></li>
+                <li><a href="#">Digital</a></li>
+                <li><a href="#">OTT Streaming</a></li>
+                <li><a href="#">Social Media</a></li>
+                <li><a href="#">Print</a></li>
+                <li><a href="#">OOH</a></li>
+                <li><a href="#">Radio</a></li>
+                <li><a href="#">Cinema</a></li>
+            </ul>
+          </li>
+          <li class="dropdown-item">
+            <a href="#" class="nav-link dropdown-toggle" id="nav-more">More <i data-lucide="chevron-down"></i></a>
+            <ul class="dropdown-menu-list">
+                              <li><a href="#">The Sreekant Interview</a></li>
+                <li><a href="#">Creative Showcase</a></li>
+                <li><a href="#">Authors</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">About Us</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ─── ROW 4: Live Updates Strip ────────────────────────────── -->
+    <div class="live-updates-bar" id="live-updates-section">
+      <div class="live-label">
+        <span class="live-indicator-dot"></span>
+        <span>LIVE NOW</span>
+      </div>
+      <div class="live-ticker-wrapper">
+        <div class="live-ticker-content" id="live-ticker-text">
+          <a href="#" class="live-update-link" data-article-id="live-1">Tamil Nadu Assembly Updates</a>
+          <span class="live-bullet">•</span>
+          <a href="#" class="live-update-link" data-article-id="live-2">CSK vs RCB Highlights</a>
+          <span class="live-bullet">•</span>
+          <a href="#" class="live-update-link" data-article-id="live-3">Gold Price Today</a>
+          <span class="live-bullet">•</span>
+          <a href="#" class="live-update-link" data-article-id="live-4">Weather Alerts</a>
+          <span class="live-bullet">•</span>
+          <a href="#" class="live-update-link" data-article-id="live-5">Election Results</a>
+        </div>
+      </div>
+    </div>
+
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobile-nav-drawer">
+    <div class="drawer-header">
+      <a href="/" class="brand-logo">
+        <span class="logo-kings">KINGS</span>
+        <span class="logo-badge">24<span class="logo-cross">×</span>7</span>
+      </a>
+      <button class="action-btn" id="drawer-close-btn" aria-label="Close Menu">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+    <nav class="drawer-nav">
+      <ul>
+        <li><a href="#" class="drawer-link active">Home</a></li>
+        <li><a href="#" class="drawer-link">Tamil Nadu</a></li>
+        <li><a href="#" class="drawer-link">India</a></li>
+        <li><a href="#" class="drawer-link">World</a></li>
+        <li><a href="#" class="drawer-link">Politics</a></li>
+        <li><a href="#" class="drawer-link">Business</a></li>
+        <li><a href="#" class="drawer-link">Sports</a></li>
+        <li><a href="#" class="drawer-link">Videos</a></li>
+        <li><a href="#" class="drawer-link">Local News</a></li>
+        <li><a href="#" class="drawer-link">Cinema</a></li>
+        <li><a href="#" class="drawer-link">Technology</a></li>
+        <li><a href="#" class="drawer-link">Education</a></li>
+        <li><a href="#" class="drawer-link">Entertainment</a></li>
+        <li><a href="#" class="drawer-link">Health</a></li>
+        <li><a href="#" class="drawer-link">Lifestyle</a></li>
+        <li><a href="#" class="drawer-link">Photo Gallery</a></li>
+        <li><a href="#" class="drawer-link">Fact Check</a></li>
+        <li><a href="#" class="drawer-link">Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="drawer-overlay" id="mobile-drawer-overlay"></div>
+
+
+
+  <!-- Search Modal Overlay -->
+  <div class="search-modal" id="search-overlay">
+    <div class="search-modal-container">
+      <div class="search-input-wrapper">
+        <i data-lucide="search" class="search-modal-icon"></i>
+        <input type="text" placeholder="Search for news, videos, topics..." id="search-input" autofocus>
+        <button class="search-close-btn" id="search-close-btn"><i data-lucide="x"></i></button>
+      </div>
+      <div class="search-results-preview" id="search-preview">
+        <h4>Trending Searches</h4>
+        <ul>
+          <li><a href="#"><i data-lucide="trending-up"></i> Chennai Metro Route Map</a></li>
+          <li><a href="#"><i data-lucide="trending-up"></i> Tamil Nadu Gold Rate Today</a></li>
+          <li><a href="#"><i data-lucide="trending-up"></i> CSK vs RCB Scorecard</a></li>
+          <li><a href="#"><i data-lucide="trending-up"></i> Upcoming Movies Tamil</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Login Modal Overlay -->
+  <div class="login-modal" id="login-overlay">
+    <div class="login-modal-container">
+      <button class="modal-close-btn" id="login-close-btn"><i data-lucide="x"></i></button>
+      <div class="login-box">
+        <div class="login-header">
+          <span class="logo-kings">KINGS</span>
+          <span class="logo-badge">24<span class="logo-cross">×</span>7</span>
+          <h3>Welcome Back</h3>
+          <p>Sign in to customize your news feed and save articles.</p>
+        </div>
+        <form class="login-form" id="auth-form" onsubmit="event.preventDefault();">
+          <div class="form-group">
+            <label for="login-email">Email Address</label>
+            <input type="email" id="login-email" placeholder="name@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" placeholder="••••••••" required>
+          </div>
+          <div class="form-options">
+            <label class="remember-me">
+              <input type="checkbox"> Remember me
+            </label>
+            <a href="#" class="forgot-password">Forgot Password?</a>
+          </div>
+          <button type="submit" class="btn-primary" id="btn-signin">Sign In</button>
+        </form>
+        <div class="login-footer">
+          <p>Don't have an account? <a href="#" id="toggle-signup">Create Account</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notifications Drawer -->
+  <div class="notifications-drawer" id="notifications-drawer">
+    <div class="drawer-header">
+      <h3>Notifications</h3>
+      <button class="action-btn" id="notifications-close-btn"><i data-lucide="x"></i></button>
+    </div>
+    <div class="notifications-list">
+      <div class="notification-item unread">
+        <div class="noti-indicator"></div>
+        <div class="noti-content">
+          <p class="noti-text"><strong>BREAKING:</strong> Heavy rain alert issued for Chennai and adjacent districts for next 24 hours.</p>
+          <span class="noti-time">5 mins ago</span>
+        </div>
+      </div>
+      <div class="notification-item unread">
+        <div class="noti-indicator"></div>
+        <div class="noti-content">
+          <p class="noti-text"><strong>Sports:</strong> India clinches a thrilling last-ball win against Pakistan in the Asia Cup.</p>
+          <span class="noti-time">2 hours ago</span>
+        </div>
+      </div>
+      <div class="notification-item">
+        <div class="noti-content">
+          <p class="noti-text"><strong>Cinema:</strong> Thalapathy Vijay's next movie official title to be revealed tonight at 8 PM.</p>
+          <span class="noti-time">5 hours ago</span>
+        </div>
+      </div>
+    </div>
+    <div class="notifications-footer">
+      <a href="#" class="view-all-notifications">Mark all as read</a>
+    </div>
+  </div>
+  <div class="notifications-overlay" id="notifications-overlay"></div>
+
+  <!-- Main Content Wrapper -->
+  <main class="main-content">
+    
+    <!-- Hero Section (Featured Carousel + Sidebar) -->
+    <section class="hero-section" id="featured-hero">
+      <div class="hero-wrapper">
+        
+        <!-- Left: News Carousel -->
+        <div class="hero-carousel-container" id="hero-carousel">
+          <div class="carousel-track" id="carousel-track">
+            
+            <!-- Slide 1 -->
+            <div class="carousel-slide active" data-index="0" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" data-title="Chennai Metro Phase 2 Cabinet Approval">
+              <img src="https://images.unsplash.com/photo-1541417904950-b855846fe074?w=1200&auto=format&fit=crop&q=80" alt="Chennai Metro Phase 2">
+              <div class="carousel-overlay"></div>
+              <div class="carousel-info">
+                <div class="slide-meta-row">
+                  <span class="category-badge top-story">Top Story</span>
+                  <span class="slide-meta-item"><i data-lucide="clock"></i> 2 min read</span>
+                  <span class="slide-meta-item"><i data-lucide="eye"></i> 12K views</span>
+                </div>
+                <h2 class="slide-headline">Chennai Metro Phase 2 Expansion Gets Cabinet Approval</h2>
+                <p class="slide-desc">The mega project will cover 118.9 km and connect key IT corridors with suburban areas, boosting public infrastructure significantly.</p>
+                <a href="#" class="watch-now-btn" id="watch-slide-0" onclick="event.preventDefault();">
+                  <i data-lucide="play" class="play-fill-icon"></i> Watch Now
+                </a>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-slide" data-index="1" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4" data-title="ISRO Launches New Communication Satellite">
+              <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?w=1200&auto=format&fit=crop&q=80" alt="ISRO Launch">
+              <div class="carousel-overlay"></div>
+              <div class="carousel-info">
+                <div class="slide-meta-row">
+                  <span class="category-badge top-story">Technology</span>
+                  <span class="slide-meta-item"><i data-lucide="clock"></i> 3 min read</span>
+                  <span class="slide-meta-item"><i data-lucide="eye"></i> 8.5K views</span>
+                </div>
+                <h2 class="slide-headline">ISRO Launches New Communication Satellite Successfully</h2>
+                <p class="slide-desc">The heavy-lift launcher placed the state-of-the-art satellite into perfect orbit, expanding high-speed internet to remote islands.</p>
+                <a href="#" class="watch-now-btn" id="watch-slide-1" onclick="event.preventDefault();">
+                  <i data-lucide="play" class="play-fill-icon"></i> Watch Now
+                </a>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-slide" data-index="2" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" data-title="Sensex Rises 600 Points as Market Closes in Green">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1200&auto=format&fit=crop&q=80" alt="Stock Market Green">
+              <div class="carousel-overlay"></div>
+              <div class="carousel-info">
+                <div class="slide-meta-row">
+                  <span class="category-badge top-story">Business</span>
+                  <span class="slide-meta-item"><i data-lucide="clock"></i> 2 min read</span>
+                  <span class="slide-meta-item"><i data-lucide="eye"></i> 15K views</span>
+                </div>
+                <h2 class="slide-headline">Sensex Rises 600 Points as Market Closes in Green</h2>
+                <p class="slide-desc">Investors gain ₹3.2 lakh crore in a single day as tech and financial shares surge amid positive global market sentiment.</p>
+                <a href="#" class="watch-now-btn" id="watch-slide-2" onclick="event.preventDefault();">
+                  <i data-lucide="play" class="play-fill-icon"></i> Watch Now
+                </a>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-slide" data-index="3" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4" data-title="India Wins Historic Gold in Athletics">
+              <img src="https://via.placeholder.com/1200x700?text=Athletics" alt="Athletics Sports">
+              <div class="carousel-overlay"></div>
+              <div class="carousel-info">
+                <div class="slide-meta-row">
+                  <span class="category-badge top-story">Sports</span>
+                  <span class="slide-meta-item"><i data-lucide="clock"></i> 4 min read</span>
+                  <span class="slide-meta-item"><i data-lucide="eye"></i> 22K views</span>
+                </div>
+                <h2 class="slide-headline">India Wins Historic Gold in Asian Games Athletics</h2>
+                <p class="slide-desc">A sensational performance by the 4x400m relay team brings home the yellow metal with a record-breaking run.</p>
+                <a href="#" class="watch-now-btn" id="watch-slide-3" onclick="event.preventDefault();">
+                  <i data-lucide="play" class="play-fill-icon"></i> Watch Now
+                </a>
+              </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="carousel-slide" data-index="4" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4" data-title="Actor Vijay's Next Movie Announcement Sparks Huge Buzz">
+              <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=1200&auto=format&fit=crop&q=80" alt="Movie Launch">
+              <div class="carousel-overlay"></div>
+              <div class="carousel-info">
+                <div class="slide-meta-row">
+                  <span class="category-badge top-story">Cinema</span>
+                  <span class="slide-meta-item"><i data-lucide="clock"></i> 2 min read</span>
+                  <span class="slide-meta-item"><i data-lucide="eye"></i> 30K views</span>
+                </div>
+                <h2 class="slide-headline">Actor Vijay's Next Movie Announcement Sparks Huge Buzz</h2>
+                <p class="slide-desc">The details of Kollywood star's final cinematic project sent social media platforms into a frenzy within minutes.</p>
+                <a href="#" class="watch-now-btn" id="watch-slide-4" onclick="event.preventDefault();">
+                  <i data-lucide="play" class="play-fill-icon"></i> Watch Now
+                </a>
+              </div>
+            </div>
+
+            <!-- Slide 6 -->
+            <div class="carousel-slide" data-index="5" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4" data-title="Heavy Rain Alert Issued for Chennai and Coastal Districts">
+              <img src="https://images.unsplash.com/photo-1428908728789-d2de25dbd4e2?w=1200&auto=format&fit=crop&q=80" alt="Rains in City">
+              <div class="carousel-overlay"></div>
+              <div class="carousel-info">
+                <div class="slide-meta-row">
+                  <span class="category-badge top-story">Weather</span>
+                  <span class="slide-meta-item"><i data-lucide="clock"></i> 3 min read</span>
+                  <span class="slide-meta-item"><i data-lucide="eye"></i> 18K views</span>
+                </div>
+                <h2 class="slide-headline">Heavy Rain Alert Issued for Chennai and Coastal Districts</h2>
+                <p class="slide-desc">The meteorological department predicts intense convective rain over the city, advising precautions for residents.</p>
+                <a href="#" class="watch-now-btn" id="watch-slide-5" onclick="event.preventDefault();">
+                  <i data-lucide="play" class="play-fill-icon"></i> Watch Now
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Carousel Navigation Arrows -->
+          <button class="carousel-nav-btn prev" id="carousel-prev-btn" aria-label="Previous Slide">
+            <i data-lucide="chevron-left"></i>
+          </button>
+          <button class="carousel-nav-btn next" id="carousel-next-btn" aria-label="Next Slide">
+            <i data-lucide="chevron-right"></i>
+          </button>
+
+          <!-- Slide Index Badge (e.g. 1/6) -->
+          <div class="slide-number-badge" id="slide-number-badge">1/6</div>
+
+          <!-- Carousel Dots / Pagination -->
+          <div class="carousel-dots" id="carousel-dots-container">
+            <button class="dot active" data-slide="0" aria-label="Go to slide 1"></button>
+            <button class="dot" data-slide="1" aria-label="Go to slide 2"></button>
+            <button class="dot" data-slide="2" aria-label="Go to slide 3"></button>
+            <button class="dot" data-slide="3" aria-label="Go to slide 4"></button>
+            <button class="dot" data-slide="4" aria-label="Go to slide 5"></button>
+            <button class="dot" data-slide="5" aria-label="Go to slide 6"></button>
+          </div>
+        </div>
+
+        <!-- Right: Stacked Featured Cards -->
+        <aside class="hero-sidebar" id="hero-sidebar-cards">
+          
+          <!-- Card 1 -->
+          <div class="sidebar-card" id="side-card-1" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4" data-title="India Clinches Thriller Against Pakistan">
+            <div class="card-image-wrapper">
+              <img src="https://via.placeholder.com/400x250?text=Sports" alt="Sports Story">
+              <span class="sidebar-badge sports">SPORTS</span>
+            </div>
+            <div class="card-details">
+              <h3 class="card-headline">India Clinches Thriller Against Pakistan</h3>
+              <a href="#" class="watch-video-link" onclick="event.preventDefault();"><i data-lucide="play"></i> Watch Video</a>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="sidebar-card" id="side-card-2" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4" data-title="Vijay's Next Movie Official Announcement">
+            <div class="card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400&auto=format&fit=crop&q=80" alt="Cinema Story">
+              <span class="sidebar-badge cinema">CINEMA</span>
+            </div>
+            <div class="card-details">
+              <h3 class="card-headline">Vijay's Next Movie Official Announcement</h3>
+              <a href="#" class="watch-video-link" onclick="event.preventDefault();"><i data-lucide="play"></i> Watch Video</a>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="sidebar-card" id="side-card-3" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4" data-title="G7 Summit: Leaders Reach Historic Climate Deal">
+            <div class="card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?w=400&auto=format&fit=crop&q=80" alt="World Story">
+              <span class="sidebar-badge world">WORLD</span>
+            </div>
+            <div class="card-details">
+              <h3 class="card-headline">G7 Summit: Leaders Reach Historic Climate Deal</h3>
+              <a href="#" class="watch-video-link" onclick="event.preventDefault();"><i data-lucide="play"></i> Watch Video</a>
+            </div>
+          </div>
+
+        </aside>
+
+    </section>
+
+    <!-- Editor's Picks Section -->
+    <section class="section-container" id="editors-picks-section">
+      <div class="section-header">
+        <h2 class="section-title"><i data-lucide="sparkles" class="picks-icon"></i> Editor's Picks</h2>
+        <a href="#" class="view-all-link">View All <i data-lucide="arrow-right"></i></a>
+      </div>
+      
+      <!-- Skeleton loader wrapper -->
+      <div class="editors-picks-grid skeleton-container-wrapper" id="editors-picks-skeleton">
+        <div class="skeleton-card">
+          <div class="skeleton skeleton-image"></div>
+          <div class="skeleton-body">
+            <div class="skeleton skeleton-text title"></div>
+            <div class="skeleton skeleton-text short"></div>
+            <div class="skeleton skeleton-text meta"></div>
+          </div>
+        </div>
+        <div class="skeleton-card">
+          <div class="skeleton skeleton-image"></div>
+          <div class="skeleton-body">
+            <div class="skeleton skeleton-text title"></div>
+            <div class="skeleton skeleton-text short"></div>
+            <div class="skeleton skeleton-text meta"></div>
+          </div>
+        </div>
+        <div class="skeleton-card">
+          <div class="skeleton skeleton-image"></div>
+          <div class="skeleton-body">
+            <div class="skeleton skeleton-text title"></div>
+            <div class="skeleton skeleton-text short"></div>
+            <div class="skeleton skeleton-text meta"></div>
+          </div>
+        </div>
+        <div class="skeleton-card">
+          <div class="skeleton skeleton-image"></div>
+          <div class="skeleton-body">
+            <div class="skeleton skeleton-text title"></div>
+            <div class="skeleton skeleton-text short"></div>
+            <div class="skeleton skeleton-text meta"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Actual Content (initially hidden) -->
+      <div class="editors-picks-grid" id="editors-picks-content" style="display: none;">
+        <!-- Card 1 -->
+        <article class="news-card editor-card" data-article-id="ep-1">
+          <div class="news-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=600&auto=format&fit=crop&q=80" alt="Green Energy Solar" loading="lazy">
+            <span class="category-badge editor-badge">Environment</span>
+          </div>
+          <div class="news-body">
+            <h3 class="news-title">Tamil Nadu's Green Energy Transition: Solar Power Capacity Doubles in 2 Years</h3>
+            <p class="news-excerpt">A comprehensive analysis of how the state's aggressive renewable energy policy has successfully added clean energy to the grid.</p>
+            <div class="news-meta">
+              <span class="news-author">Arul Mozhi</span>
+              <span class="meta-dot"></span>
+              <span class="news-time">3 hours ago</span>
+              <span class="meta-dot"></span>
+              <span class="news-reading-time">3 min read</span>
+            </div>
+          </div>
+        </article>
+        <!-- Card 2 -->
+        <article class="news-card editor-card" data-article-id="ep-2">
+          <div class="news-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&auto=format&fit=crop&q=80" alt="AI Robot" loading="lazy">
+            <span class="category-badge editor-badge">Technology</span>
+          </div>
+          <div class="news-body">
+            <h3 class="news-title">Global Tech Summit 2026: Next-Gen AI Innovations Unveiled in Chennai</h3>
+            <p class="news-excerpt">Leading researchers and tech giants demonstrate breakthroughs in medical AI, language modeling, and robotics at the annual summit.</p>
+            <div class="news-meta">
+              <span class="news-author">Priya Nair</span>
+              <span class="meta-dot"></span>
+              <span class="news-time">4 hours ago</span>
+              <span class="meta-dot"></span>
+              <span class="news-reading-time">4 min read</span>
+            </div>
+          </div>
+        </article>
+        <!-- Card 3 -->
+        <article class="news-card editor-card" data-article-id="ep-3">
+          <div class="news-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?w=600&auto=format&fit=crop&q=80" alt="Chess game" loading="lazy">
+            <span class="category-badge editor-badge">Sports</span>
+          </div>
+          <div class="news-body">
+            <h3 class="news-title">Young Chess Prodigy from Madurai Wins Grandmaster Title</h3>
+            <p class="news-excerpt">The 16-year-old chess prodigy secures their final Grandmaster norm with a brilliant victory in the final round of the open tournament.</p>
+            <div class="news-meta">
+              <span class="news-author">K. Raja</span>
+              <span class="meta-dot"></span>
+              <span class="news-time">6 hours ago</span>
+              <span class="meta-dot"></span>
+              <span class="news-reading-time">2 min read</span>
+            </div>
+          </div>
+        </article>
+        <!-- Card 4 -->
+        <article class="news-card editor-card" data-article-id="ep-4">
+          <div class="news-image-wrapper">
+            <img src="https://via.placeholder.com/600x360?text=Thanjavur" alt="Thanjavur Temple" loading="lazy">
+            <span class="category-badge editor-badge">Culture</span>
+          </div>
+          <div class="news-body">
+            <h3 class="news-title">Heritage Walk: Exploring the Chola-Era Temples of Thanjavur</h3>
+            <p class="news-excerpt">A visual tour and architectural study of the historical landmarks of Tamil Nadu, highlighting preservation efforts and history.</p>
+            <div class="news-meta">
+              <span class="news-author">S. Ram</span>
+              <span class="meta-dot"></span>
+              <span class="news-time">8 hours ago</span>
+              <span class="meta-dot"></span>
+              <span class="news-reading-time">5 min read</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Recommended For You Section (Personalization) -->
+    <section class="section-container recommended-section" id="recommended-section">
+      <div class="section-header">
+        <h2 class="section-title"><i data-lucide="user-check" class="recommended-icon"></i> Recommended For You</h2>
+        <a href="#" class="view-all-link">View All <i data-lucide="arrow-right"></i></a>
+      </div>
+      
+      <!-- Login state indicator message if not logged in -->
+      <div class="recommended-anonymous-box" id="recommended-anon-box">
+        <div class="anon-icon-wrapper">
+          <i data-lucide="lock"></i>
+        </div>
+        <div class="anon-details">
+          <h3>Sign in for Personalized Recommendations</h3>
+          <p>Get instant news recommendations curated especially for you based on your reading interests and categories.</p>
+          <button class="btn-primary mini-login-trigger" id="mini-login-btn">Sign In Now</button>
+        </div>
+      </div>
+
+      <!-- Dynamic recommendations content (initially hidden, populated when logged in) -->
+      <div class="recommended-grid" id="recommended-grid-content" style="display: none;">
+        <!-- Will be dynamically populated with cards based on user clicks -->
+      </div>
+    </section>
+
+    <!-- Explore Categories Section -->
+    <section class="section-container" id="categories-section">
+      <div class="section-header">
+        <h2 class="section-title">Explore Categories</h2>
+        <a href="#" class="view-all-link">View All <i data-lucide="arrow-right"></i></a>
+      </div>
+      <div class="categories-grid">
+        
+        <a href="#" class="category-card" id="cat-politics">
+          <div class="category-icon-wrapper color-politics">
+            <i data-lucide="landmark"></i>
+          </div>
+          <span class="category-name">Politics</span>
+        </a>
+
+        <a href="#" class="category-card" id="cat-business">
+          <div class="category-icon-wrapper color-business">
+            <i data-lucide="trending-up"></i>
+          </div>
+          <span class="category-name">Business</span>
+        </a>
+
+        <a href="#" class="category-card" id="cat-sports">
+          <div class="category-icon-wrapper color-sports">
+            <i data-lucide="award"></i>
+          </div>
+          <span class="category-name">Sports</span>
+        </a>
+
+        <a href="#" class="category-card" id="cat-cinema">
+          <div class="category-icon-wrapper color-cinema">
+            <i data-lucide="clapperboard"></i>
+          </div>
+          <span class="category-name">Cinema</span>
+        </a>
+
+        <a href="#" class="category-card" id="cat-technology">
+          <div class="category-icon-wrapper color-tech">
+            <i data-lucide="cpu"></i>
+          </div>
+          <span class="category-name">Technology</span>
+        </a>
+
+        <a href="#" class="category-card" id="cat-education">
+          <div class="category-icon-wrapper color-education">
+            <i data-lucide="graduation-cap"></i>
+          </div>
+          <span class="category-name">Education</span>
+        </a>
+
+        <a href="#" class="category-card" id="cat-local">
+          <div class="category-icon-wrapper color-local">
+            <i data-lucide="map-pin"></i>
+          </div>
+          <span class="category-name">Local News</span>
+        </a>
+
+        <a href="#" class="category-card" id="cat-world">
+          <div class="category-icon-wrapper color-world">
+            <i data-lucide="globe"></i>
+          </div>
+          <span class="category-name">World</span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- Trending Now Section -->
+    <section class="section-container" id="trending-section">
+      <div class="section-header">
+        <h2 class="section-title"><i data-lucide="flame" class="fire-icon"></i> Trending Now</h2>
+        <a href="#" class="view-all-link">View All <i data-lucide="arrow-right"></i></a>
+      </div>
+      <div class="trending-grid">
+        
+        <div class="trending-card" id="trend-1">
+          <span class="trending-number">1</span>
+          <div class="trending-details">
+            <h3 class="trending-headline">Union Budget 2024 Key Announcements That You Should Know</h3>
+            <span class="trending-reads">2.4K reads</span>
+          </div>
+        </div>
+
+        <div class="trending-card" id="trend-2">
+          <span class="trending-number">2</span>
+          <div class="trending-details">
+            <h3 class="trending-headline">CSK Beats RCB by 28 Runs in Thrilling Match</h3>
+            <span class="trending-reads">1.8K reads</span>
+          </div>
+        </div>
+
+        <div class="trending-card" id="trend-3">
+          <span class="trending-number">3</span>
+          <div class="trending-details">
+            <h3 class="trending-headline">Rain Alert in 12 Districts of Tamil Nadu</h3>
+            <span class="trending-reads">1.6K reads</span>
+          </div>
+        </div>
+
+        <div class="trending-card" id="trend-4">
+          <span class="trending-number">4</span>
+          <div class="trending-details">
+            <h3 class="trending-headline">WhatsApp Introduces New Privacy Features</h3>
+            <span class="trending-reads">1.2K reads</span>
+          </div>
+        </div>
+
+        <div class="trending-card" id="trend-5">
+          <span class="trending-number">5</span>
+          <div class="trending-details">
+            <h3 class="trending-headline">Gold Prices Hit All Time High in Chennai</h3>
+            <span class="trending-reads">1.1K reads</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Fact Check Section -->
+    <section class="section-container" id="factcheck-section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="check-icon-symbol">✓</span> FACT CHECK</h2>
+        <a href="#" class="view-all-link">View All <i data-lucide="arrow-right"></i></a>
+      </div>
+      <div class="factcheck-grid">
+        <!-- Fact Card 1 -->
+        <div class="factcheck-card" data-article-id="fc-1">
+          <div class="factcheck-header">
+            <span class="factcheck-badge false"><i data-lucide="x-circle"></i> FALSE</span>
+            <span class="factcheck-source">WhatsApp Viral Message</span>
+          </div>
+          <div class="factcheck-body">
+            <p class="factcheck-claim">"Claim: Tamil Nadu Government is giving free laptops to all 2026 college graduates."</p>
+            <h4 class="factcheck-headline">Our Verdict: Misleading claim; laptops are only distributed for specific scholarship programs.</h4>
+          </div>
+          <div class="factcheck-footer">
+            <span class="factcheck-date">Updated 1 day ago</span>
+            <span class="factcheck-read-more">Read Verdict &rarr;</span>
+          </div>
+        </div>
+        <!-- Fact Card 2 -->
+        <div class="factcheck-card" data-article-id="fc-2">
+          <div class="factcheck-header">
+            <span class="factcheck-badge true"><i data-lucide="check-circle"></i> TRUE</span>
+            <span class="factcheck-source">Social Media Photo</span>
+          </div>
+          <div class="factcheck-body">
+            <p class="factcheck-claim">"Claim: NASA released a high-resolution photo of Chennai coast showing bioluminescence."</p>
+            <h4 class="factcheck-headline">Our Verdict: Verified; the photo was shot by the ISS astronaut on June 10, 2026.</h4>
+          </div>
+          <div class="factcheck-footer">
+            <span class="factcheck-date">Updated 2 days ago</span>
+            <span class="factcheck-read-more">Read Verdict &rarr;</span>
+          </div>
+        </div>
+        <!-- Fact Card 3 -->
+        <div class="factcheck-card" data-article-id="fc-3">
+          <div class="factcheck-header">
+            <span class="factcheck-badge false"><i data-lucide="x-circle"></i> FALSE</span>
+            <span class="factcheck-source">Facebook Post</span>
+          </div>
+          <div class="factcheck-body">
+            <p class="factcheck-claim">"Claim: Reserve Bank of India to withdraw all current ₹500 currency notes."</p>
+            <h4 class="factcheck-headline">Our Verdict: Fake; RBI officially confirmed there is no such plan to withdraw ₹500 notes.</h4>
+          </div>
+          <div class="factcheck-footer">
+            <span class="factcheck-date">Updated 3 days ago</span>
+            <span class="factcheck-read-more">Read Verdict &rarr;</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Content Split Layout (Latest News + Short News & Follow Us Side Panel) -->
+    <div class="content-split-layout">
+      
+      <!-- Left Column: Latest News Grid -->
+      <section class="latest-news-section" id="latest-news-container">
+        <div class="section-header">
+          <h2 class="section-title">Latest News</h2>
+        </div>
+        
+        <div class="latest-news-grid" id="news-grid">
+          
+          <!-- Card 1 -->
+          <article class="news-card" id="news-card-1">
+            <div class="news-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?w=600&auto=format&fit=crop&q=80" alt="Tamil Nadu Assembly">
+            </div>
+            <div class="news-body">
+              <h3 class="news-title">Tamil Nadu Assembly Session: Key Highlights and Announcements</h3>
+              <div class="news-meta">
+                <span class="news-time">10 mins ago</span>
+                <span class="meta-dot"></span>
+                <span class="news-reads">2.3K reads</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="news-card" id="news-card-2">
+            <div class="news-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?w=600&auto=format&fit=crop&q=80" alt="ISRO rocket">
+            </div>
+            <div class="news-body">
+              <h3 class="news-title">ISRO Successfully Launches New Communication Satellite</h3>
+              <div class="news-meta">
+                <span class="news-time">20 mins ago</span>
+                <span class="meta-dot"></span>
+                <span class="news-reads">1.9K reads</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="news-card" id="news-card-3">
+            <div class="news-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&auto=format&fit=crop&q=80" alt="Markets">
+            </div>
+            <div class="news-body">
+              <h3 class="news-title">Sensex Rises 600 Points as Market Closes in Green</h3>
+              <div class="news-meta">
+                <span class="news-time">30 mins ago</span>
+                <span class="meta-dot"></span>
+                <span class="news-reads">1.7K reads</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="news-card" id="news-card-4">
+            <div class="news-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?w=600&auto=format&fit=crop&q=80" alt="Heavy Rains">
+            </div>
+            <div class="news-body">
+              <h3 class="news-title">Heavy Rains Lashes Chennai, IMD Issues Orange Alert</h3>
+              <div class="news-meta">
+                <span class="news-time">45 mins ago</span>
+                <span class="meta-dot"></span>
+                <span class="news-reads">1.5K reads</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="news-card" id="news-card-5">
+            <div class="news-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&auto=format&fit=crop&q=80" alt="NEET Exam">
+            </div>
+            <div class="news-body">
+              <h3 class="news-title">NEET 2024 Results Announced, Check Topper List</h3>
+              <div class="news-meta">
+                <span class="news-time">1 hr ago</span>
+                <span class="meta-dot"></span>
+                <span class="news-reads">2.1K reads</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="news-card" id="news-card-6">
+            <div class="news-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1563206767-5b18f218e8de?w=600&auto=format&fit=crop&q=80" alt="WhatsApp Phone">
+            </div>
+            <div class="news-body">
+              <h3 class="news-title">WhatsApp to Stop Working on These Devices from Next Month</h3>
+              <div class="news-meta">
+                <span class="news-time">1 hr ago</span>
+                <span class="meta-dot"></span>
+                <span class="news-reads">1.3K reads</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <button class="load-more-btn" id="load-more-news-btn">
+          Load More News <i data-lucide="chevron-down"></i>
+        </button>
+      </section>
+
+      <!-- Right Column: Short News & Social Follow -->
+      <aside class="sidebar-column">
+        
+        <!-- Short News (60-sec read) -->
+        <section class="short-news-section" id="short-news-container">
+          <div class="section-header">
+            <h2 class="section-title">Short News <span class="sub-title">(60 SEC READ)</span></h2>
+            <a href="#" class="view-all-link">View All <i data-lucide="arrow-right"></i></a>
+          </div>
+          <div class="short-news-list">
+            
+            <!-- Item 1 -->
+            <div class="short-news-item" id="short-item-1">
+              <img src="https://images.unsplash.com/photo-1527018601619-a508a2be00cd?w=150&auto=format&fit=crop&q=80" alt="Petrol nozzle">
+              <div class="short-details">
+                <h3 class="short-headline">Petrol Price Cut by ₹2.50 Starting Tomorrow</h3>
+                <span class="short-time">2 mins read</span>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="short-news-item" id="short-item-2">
+              <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=150&auto=format&fit=crop&q=80" alt="Traffic rules">
+              <div class="short-details">
+                <h3 class="short-headline">New Traffic Rules in Chennai from May 1</h3>
+                <span class="short-time">1 min read</span>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="short-news-item" id="short-item-3">
+              <img src="https://via.placeholder.com/150x100?text=Cricket" alt="Cricket ball">
+              <div class="short-details">
+                <h3 class="short-headline">Rohit Sharma Becomes Fastest to 10,000 ODI Runs</h3>
+                <span class="short-time">1 min read</span>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- Follow Us Section -->
+        <section class="follow-us-section" id="follow-us-container">
+          <div class="section-header">
+            <h2 class="section-title">Follow Us</h2>
+          </div>
+          <div class="social-follow-list">
+            
+            <!-- Facebook -->
+            <div class="social-follow-card fb">
+              <div class="social-left">
+                <div class="social-icon"><i data-lucide="facebook"></i></div>
+                <div class="social-info">
+                  <span class="platform-name">Facebook</span>
+                  <span class="sub-text">Like our page</span>
+                </div>
+              </div>
+              <a href="#" class="social-action-btn" id="fb-like-btn"><i data-lucide="thumbs-up"></i> Like</a>
+            </div>
+
+            <!-- Twitter/X -->
+            <div class="social-follow-card twitter">
+              <div class="social-left">
+                <div class="social-icon">
+                  <!-- Custom SVG for Twitter/X -->
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="x-logo-svg"><path d="M4 4l11.733 11.62h-3.733z"/><path d="M20 20L8.267 8.38h3.733z"/><path d="M4 20L20 4"/></svg>
+                </div>
+                <div class="social-info">
+                  <span class="platform-name">Twitter (X)</span>
+                  <span class="sub-text">Follow us</span>
+                </div>
+              </div>
+              <a href="#" class="social-action-btn" id="x-follow-btn">Follow</a>
+            </div>
+
+            <!-- YouTube -->
+            <div class="social-follow-card youtube">
+              <div class="social-left">
+                <div class="social-icon"><i data-lucide="youtube"></i></div>
+                <div class="social-info">
+                  <span class="platform-name">YouTube</span>
+                  <span class="sub-text">Subscribe our channel</span>
+                </div>
+              </div>
+              <a href="#" class="social-action-btn yt-btn" id="yt-subscribe-btn">Subscribe</a>
+            </div>
+
+            <!-- Instagram -->
+            <div class="social-follow-card instagram">
+              <div class="social-left">
+                <div class="social-icon"><i data-lucide="instagram"></i></div>
+                <div class="social-info">
+                  <span class="platform-name">Instagram</span>
+                  <span class="sub-text">Follow us</span>
+                </div>
+              </div>
+              <a href="#" class="social-action-btn" id="ig-follow-btn">Follow</a>
+            </div>
+
+          </div>
+        </section>
+
+      </aside>
+
+    </div>
+
+    <!-- Photo Stories Section -->
+    <section class="section-container" id="photostories-section">
+      <div class="section-header">
+        <h2 class="section-title"><i data-lucide="camera" class="photo-icon"></i> Photo Stories</h2>
+        <div class="slider-controls">
+          <button class="slider-arrow prev" id="photo-slide-prev" aria-label="Previous Photo Stories">
+            <i data-lucide="chevron-left"></i>
+          </button>
+          <button class="slider-arrow next" id="photo-slide-next" aria-label="Next Photo Stories">
+            <i data-lucide="chevron-right"></i>
+          </button>
+        </div>
+      </div>
+      <div class="photostories-slider-wrapper" id="photostories-slider">
+        <div class="photostories-track" id="photostories-track">
+          <!-- Slide 1 -->
+          <div class="photo-story-card" data-article-id="ps-1">
+            <img src="https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?w=400&auto=format&fit=crop&q=80" alt="Assembly session" loading="lazy">
+            <div class="photo-story-overlay">
+              <span class="photo-badge text-politics">Politics</span>
+              <p class="photo-caption">Glimpses from the Tamil Nadu Legislative Assembly session.</p>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="photo-story-card" data-article-id="ps-2">
+            <img src="https://via.placeholder.com/400x250?text=Athletics" alt="Athletics Gold" loading="lazy">
+            <div class="photo-story-overlay">
+              <span class="photo-badge text-sports">Sports</span>
+              <p class="photo-caption">India's medal rush at the Athletics Championship events.</p>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="photo-story-card" data-article-id="ps-3">
+            <img src="https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?w=400&auto=format&fit=crop&q=80" alt="Rain in city" loading="lazy">
+            <div class="photo-story-overlay">
+              <span class="photo-badge text-weather">Weather</span>
+              <p class="photo-caption">Vibrant and moody rain-washed streets of Chennai.</p>
+            </div>
+          </div>
+          <!-- Slide 4 -->
+          <div class="photo-story-card" data-article-id="ps-4">
+            <img src="https://via.placeholder.com/400x250?text=Thanjavur" alt="Thanjavur Temple detail" loading="lazy">
+            <div class="photo-story-overlay">
+              <span class="photo-badge text-culture">Culture</span>
+              <p class="photo-caption">Architectural marvels of heritage temple carvings.</p>
+            </div>
+          </div>
+          <!-- Slide 5 -->
+          <div class="photo-story-card" data-article-id="ps-5">
+            <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?w=400&auto=format&fit=crop&q=80" alt="Rocket launch close up" loading="lazy">
+            <div class="photo-story-overlay">
+              <span class="photo-badge text-space">Space</span>
+              <p class="photo-caption">Inside the satellite launch operations room and tower.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest Videos Section (Horizontal Slider) -->
+    <section class="section-container videos-section" id="videos-section">
+      <div class="section-header">
+        <h2 class="section-title">Latest Videos</h2>
+        <div class="slider-controls">
+          <button class="slider-arrow prev" id="video-slide-prev" aria-label="Previous Videos">
+            <i data-lucide="chevron-left"></i>
+          </button>
+          <button class="slider-arrow next" id="video-slide-next" aria-label="Next Videos">
+            <i data-lucide="chevron-right"></i>
+          </button>
+          <a href="#" class="view-all-link">View All <i data-lucide="arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Horizontal scroll container -->
+      <div class="videos-slider-wrapper" id="videos-slider">
+        <div class="videos-track" id="videos-track">
+          
+          <!-- Video 1 -->
+          <div class="video-card">
+            <div class="video-thumb-wrapper">
+              <img src="https://images.unsplash.com/photo-1541417904950-b855846fe074?w=400&auto=format&fit=crop&q=80" alt="Metro video">
+              <span class="duration-badge">3:45</span>
+              <div class="video-overlay-play">
+                <i data-lucide="play" class="play-icon-bold"></i>
+              </div>
+            </div>
+            <h3 class="video-title">Chennai Metro Phase 2 Full Details</h3>
+          </div>
+
+          <!-- Video 2 -->
+          <div class="video-card">
+            <div class="video-thumb-wrapper">
+              <img src="https://via.placeholder.com/400x250?text=CSK+vs+RCB" alt="CSK vs RCB video">
+              <span class="duration-badge">6:12</span>
+              <div class="video-overlay-play">
+                <i data-lucide="play" class="play-icon-bold"></i>
+              </div>
+            </div>
+            <h3 class="video-title">CSK vs RCB Match Highlights</h3>
+          </div>
+
+          <!-- Video 3 -->
+          <div class="video-card">
+            <div class="video-thumb-wrapper">
+              <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400&auto=format&fit=crop&q=80" alt="Vijay video">
+              <span class="duration-badge">2:30</span>
+              <div class="video-overlay-play">
+                <i data-lucide="play" class="play-icon-bold"></i>
+              </div>
+            </div>
+            <h3 class="video-title">Vijay's Next Movie Announcement</h3>
+          </div>
+
+          <!-- Video 4 -->
+          <div class="video-card">
+            <div class="video-thumb-wrapper">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=400&auto=format&fit=crop&q=80" alt="Budget video">
+              <span class="duration-badge">5:10</span>
+              <div class="video-overlay-play">
+                <i data-lucide="play" class="play-icon-bold"></i>
+              </div>
+            </div>
+            <h3 class="video-title">Budget 2024 Expert Analysis</h3>
+          </div>
+
+          <!-- Video 5 -->
+          <div class="video-card">
+            <div class="video-thumb-wrapper">
+              <img src="https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?w=400&auto=format&fit=crop&q=80" alt="Climate video">
+              <span class="duration-badge">4:20</span>
+              <div class="video-overlay-play">
+                <i data-lucide="play" class="play-icon-bold"></i>
+              </div>
+            </div>
+            <h3 class="video-title">G7 Summit Key Agreements Summary</h3>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Subscription Section -->
+    <section class="newsletter-section" id="newsletter-subscription">
+      <div class="newsletter-wrapper">
+        <div class="newsletter-info">
+          <div class="newsletter-icon">
+            <i data-lucide="mail"></i>
+          </div>
+          <div class="newsletter-text">
+            <h3>STAY UPDATED 24x7</h3>
+            <p>Subscribe to our newsletter and get the latest news updates delivered to your inbox.</p>
+          </div>
+        </div>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" placeholder="Enter your email address" id="newsletter-email" required>
+          <button type="submit" class="btn-subscribe">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Premium Dark Footer -->
+  <footer class="footer-container" id="site-footer">
+    <div class="footer-wrapper">
+      
+      <!-- Logo and Description Column -->
+      <div class="footer-column footer-about">
+        <a href="/" class="brand-logo footer-logo">
+          <span class="logo-kings">KINGS</span>
+          <span class="logo-badge">24<span class="logo-cross">×</span>7</span>
+        </a>
+        <p class="footer-desc">Kings 24×7 is your trusted source for breaking news, live updates, and detailed analysis from Tamil Nadu, India, and across the globe. Stay informed with our dedicated round-the-clock news coverage.</p>
+      </div>
+
+      <!-- Quick Links Column -->
+      <div class="footer-column">
+        <h4>QUICK LINKS</h4>
+        <ul>
+  <li><a href="#" id="nav-home">Home</a></li>
+  <li><a href="#" id="nav-agencypro">Agencypro</a></li>
+  <li><a href="#" id="nav-casestudies">Case Studies</a></li>
+  <li><a href="#" id="nav-events">Events</a></li>
+  <li><a href="#" id="nav-news">News</a></li>
+  <li><a href="#" id="nav-articles">Articles</a></li>
+  <li><a href="#" id="nav-media">Media</a></li>
+  <li><a href="#" id="nav-more">More</a></li>
+</ul>
+      </div>
+
+      <!-- Categories Column -->
+      <div class="footer-column">
+        <h4>CATEGORIES</h4>
+        <div class="footer-categories-grid">
+          <ul>
+            <li><a href="#">Politics</a></li>
+            <li><a href="#">Sports</a></li>
+            <li><a href="#">Cinema</a></li>
+            <li><a href="#">Technology</a></li>
+          </ul>
+          <ul>
+            <li><a href="#">Business</a></li>
+            <li><a href="#">World</a></li>
+            <li><a href="#">Education</a></li>
+            <li><a href="#">Local News</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Social and App Links Column -->
+      <div class="footer-column footer-connect">
+        <h4>FOLLOW US</h4>
+        <div class="footer-social-icons">
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" aria-label="Twitter X">
+            <!-- Custom SVG for Twitter/X -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="x-logo-svg"><path d="M4 4l11.733 11.62h-3.733z"/><path d="M20 20L8.267 8.38h3.733z"/><path d="M4 20L20 4"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+        </div>
+        
+        <h4>DOWNLOAD APP</h4>
+        <div class="app-download-buttons">
+          <a href="#" class="app-btn store-play" id="playstore-link" title="Download on Google Play">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play Store">
+          </a>
+          <a href="#" class="app-btn store-apple" id="appstore-link" title="Download on App Store">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="App Store">
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Sub Footer Copyright -->
+    <div class="footer-bottom">
+      <p>&copy; 2026 Kings 24×7. All Rights Reserved. Designed with excellence.</p>
+    </div>
+  </footer>
+
+  <!-- Immersive Full-Screen Video Player -->
+  <div class="video-player-modal" id="immersive-player">
+    <div class="player-container">
+      
+      <!-- HTML5 Video element -->
+      <video id="player-video" src="" preload="metadata" playsinline></video>
+      
+      <!-- Overlay controls -->
+      <div class="player-controls-overlay" id="player-controls-overlay">
+        
+        <!-- Top Control Bar -->
+        <div class="player-top-bar">
+          <div class="player-title-info">
+            <span class="logo-kings">KINGS</span>
+            <span class="logo-badge">24<span class="logo-cross">×</span>7</span>
+            <span class="player-video-title" id="player-video-title">Video Title</span>
+          </div>
+          <button class="player-close-btn" id="player-close-btn" aria-label="Exit Player">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+
+        <!-- Middle Play State Indicator -->
+        <div class="player-middle-action" id="player-middle-action">
+          <i data-lucide="play" id="player-middle-icon"></i>
+        </div>
+
+        <!-- Bottom Control Bar -->
+        <div class="player-bottom-bar">
+          
+          <!-- Progress Bar Row -->
+          <div class="progress-container" id="player-progress-container">
+            <div class="progress-track">
+              <div class="progress-buffered" id="player-progress-buffered"></div>
+              <div class="progress-play" id="player-progress-play"></div>
+              <div class="progress-handle" id="player-progress-handle"></div>
+            </div>
+          </div>
+
+          <!-- Actions Row -->
+          <div class="player-actions-row">
+            
+            <div class="actions-left">
+              <!-- Play / Pause -->
+              <button class="control-btn" id="player-play-btn" aria-label="Play">
+                <i data-lucide="play" id="player-play-icon"></i>
+              </button>
+              
+              <!-- Skip 10s back -->
+              <button class="control-btn" id="player-rewind-btn" aria-label="Rewind 10 seconds" title="-10s">
+                <i data-lucide="rotate-ccw"></i>
+              </button>
+
+              <!-- Skip 10s forward -->
+              <button class="control-btn" id="player-forward-btn" aria-label="Forward 10 seconds" title="+10s">
+                <i data-lucide="rotate-cw"></i>
+              </button>
+              
+              <!-- Volume Area -->
+              <div class="volume-container">
+                <button class="control-btn" id="player-volume-btn" aria-label="Mute">
+                  <i data-lucide="volume-2" id="player-volume-icon"></i>
+                </button>
+                <input type="range" class="volume-slider" id="player-volume-slider" min="0" max="1" step="0.05" value="1">
+              </div>
+
+              <!-- Time display -->
+              <span class="time-display">
+                <span id="player-time-current">00:00</span> / <span id="player-time-duration">00:00</span>
+              </span>
+            </div>
+
+            <div class="actions-right">
+              
+              <!-- Quality Selector -->
+              <div class="quality-selector-container">
+                <button class="control-btn quality-btn" id="player-quality-btn" aria-label="Video Quality">
+                  <span id="quality-label">1080p</span> <i data-lucide="settings" class="settings-gear-icon"></i>
+                </button>
+                <div class="quality-dropdown" id="player-quality-dropdown">
+                  <ul>
+                    <li class="quality-option active" data-quality="1080p">1080p (FHD) <i data-lucide="check" class="check-icon"></i></li>
+                    <li class="quality-option" data-quality="720p">720p (HD) <i data-lucide="check" class="check-icon"></i></li>
+                    <li class="quality-option" data-quality="480p">480p (SD) <i data-lucide="check" class="check-icon"></i></li>
+                    <li class="quality-option" data-quality="auto">Auto <i data-lucide="check" class="check-icon"></i></li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Fullscreen Toggle -->
+              <button class="control-btn" id="player-fullscreen-btn" aria-label="Toggle Fullscreen">
+                <i data-lucide="maximize" id="player-fullscreen-icon"></i>
+              </button>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Unused article viewer modal removed -->
+
+  <!-- Mobile Bottom Navigation Bar -->
+  <nav class="mobile-bottom-nav">
+    <a href="#" class="mobile-nav-item active" id="m-nav-home">
+      <i data-lucide="home"></i>
+      <span>Home</span>
+    </a>
+    <a href="#" class="mobile-nav-item" id="m-nav-videos">
+      <i data-lucide="video"></i>
+      <span>Videos</span>
+    </a>
+    <a href="#" class="mobile-nav-item" id="m-nav-live">
+      <div class="live-dot-nav"><span class="nav-dot"></span></div>
+      <span>Live</span>
+    </a>
+    <a href="#" class="mobile-nav-item" id="m-nav-alerts">
+      <i data-lucide="bell"></i>
+      <span>Alerts</span>
+    </a>
+    <a href="#" class="mobile-nav-item" id="m-nav-profile">
+      <i data-lucide="user"></i>
+      <span>Profile</span>
+    </a>
+  </nav>
+
+  <!-- Scripts -->
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

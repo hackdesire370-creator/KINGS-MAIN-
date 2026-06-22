@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KINGS 24×7 | Tamil Nadu, India, World & Latest News</title>
+  <meta name="description" content="Get the latest and breaking news from India, Tamil Nadu, World, Politics, Business, Sports, Cinema, and Technology. KINGS 24×7 brings you instant news updates 24x7.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="/style.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  
+  <!-- Visually hidden H1 for SEO -->
+  <h1 class="sr-only">KINGS 24×7 Digital News Media Portal</h1>
+
+  <!-- ╔══════════════════════════════════════════════════════════════╗
+       ║  SITE HEADER — Sticky 3-Row Structure                      ║
+       ║  Row 1 │ Logo + Actions                                     ║
+       ║  Row 2 │ Breaking News Ticker                               ║
+       ║  Row 3 │ Main Navigation Bar                                ║
+       ╚══════════════════════════════════════════════════════════════╝ -->
+  <header class="site-header" id="main-navbar">
+
+    <!-- ─── ROW 1: Top Bar ─────────────────────────────────────────── -->
+    <div class="top-bar">
+      <div class="top-bar-inner">
+
+        <!-- Brand Logo — Far Left -->
+        <a href="/" class="brand-logo" id="nav-logo">
+          <span class="logo-kings">KINGS</span>
+          <span class="logo-badge">24<span class="logo-cross">×</span>7</span>
+        </a>
+
+        <!-- Right-Side Actions — Far Right -->
+        <div class="header-actions">
+
+          <!-- Account Dropdown -->
+          <div class="account-dropdown" id="account-dropdown">
+            <button class="btn-outlined user-profile-btn" id="account-btn" aria-haspopup="true" aria-expanded="false" title="Account">
+              <i data-lucide="user"></i>
+              <span class="login-text">Account <span class="dropdown-caret">▼</span></span>
+            </button>
+            <ul class="account-menu" id="account-menu" aria-label="Account menu">
+              <li class="account-menu-item" data-target="/auth">User</li>
+              <li class="account-menu-item" data-target="/admin-login">Admin</li>
+              <li class="account-menu-item" data-target="/super-admin-login">Ultra Super Admin</li>
+            </ul>
+          </div>
+
+          <!-- Notification Bell -->
+          <button class="action-btn notification-bell-btn" id="notification-btn" aria-label="Notifications" title="Notifications">
+            <i data-lucide="bell"></i>
+            <span class="notification-dot"></span>
+          </button>
+
+          <!-- Subscribe — Extreme Right -->
+          <button class="nav-subscribe-btn" id="nav-subscribe-btn" aria-label="Subscribe Premium">
+            <i data-lucide="crown"></i>
+            <span>SUBSCRIBE</span>
+          </button>
+
+          <!-- Mobile Hamburger (hidden on desktop) -->
+          <button class="action-btn mobile-menu-toggle" id="menu-toggle-btn" aria-label="Toggle Menu">
+            <i data-lucide="menu"></i>
+          </button>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── ROW 2: Breaking News Ticker ──────────────────────────── -->
+    <div class="breaking-news-bar" id="breaking-news-section">
+      <div class="ticker-label">
+        <i data-lucide="radio" class="pulse-icon"></i>
+        <span>BREAKING NEWS</span>
+      </div>
+      <div class="ticker-content-wrapper">
+        <div class="ticker-content" id="ticker-text">
+          <span>Chennai Metro Phase 2 Expansion Approved: The project will cover 118.9 km across the city</span>
+          <span class="ticker-bullet">•</span>
+          <span>India Wins Historic Gold in Asian Games Athletics: Clean sweep in 4x400m relay event</span>
+          <span class="ticker-bullet">•</span>
+          <span>New Education Policy Implementation Update: Core subjects to get structural revisions from next term</span>
+          <span class="ticker-bullet">•</span>
+          <span>Tamil Nadu Rains Update: Heavy downpour expected in coastal districts, alert issued for Chennai</span>
+          <span class="ticker-bullet">•</span>
+          <span>Sensex Rises 600 Points as Market Closes Green: Tech and banking shares lead the rally</span>
+        </div>
+      </div>
+      <a href="#" class="view-all-breaking-link" id="view-all-breaking-btn">
+        <span>View All Breaking News</span>
+        <i data-lucide="arrow-right"></i>
+      </a>
+      <button class="ticker-search-btn" id="search-trigger-btn" aria-label="Search News" title="Search News">
+        <i data-lucide="search"></i>
+      </button>
+    </div>
+
+    <!-- ─── ROW 3: Main Navigation Bar ───────────────────────────── -->
+    <nav class="main-nav-bar" id="desktop-nav">
+      <div class="main-nav-inner">
+        <ul class="main-nav-list">
+          <li><a href="#" class="nav-link active" id="nav-home">Home</a></li>
+          <li class="dropdown-item">
+            <a href="#" class="nav-link dropdown-toggle" id="nav-agencypro">Agencypro</a>
+          </li>
+          <li class="dropdown-item">
+            <a href="#" class="nav-link dropdown-toggle" id="nav-casestudies">Case Studies</a>
+
+          </li>
+          <li class="dropdown-item">
+            <a href="#" class="nav-link dropdown-toggle" id="nav-events">Events <i data-lucide="chevron-down"></i></a>
+            <ul class="dropdown-menu-list">
+                              <li><a href="#">Dashboard</a></li>
+                <li><a href="#">Roundtable</a></li>
+                <li><a href="#">Webinar</a></li>
+                <li><a href="#">Kings 24*7 League Members</a></li>
+            </ul>
+          </li>
+          <li class="dropdown-item">
+            <a href="#" class="nav-link dropdown-toggle" id="nav-news">News <i data-lucide="chevron-down"></i></a>
+            <ul class="dropdown-menu-list">
+                              <li><a href="#">Advertising</a></li>
+                <li><a href="#">Marketing</a></li>
+                <li><a href="#">Brands and Content</a></li>
+                <li><a href="#">People Spotting</a></li>
+            </ul>
+          </li>
+          <li class="dropdown-item">
+            <a href="#" class="nav-link dropdown-toggle" id="nav-articles">Articles <i data-lucide="chevron-down"></i></a>
+            <ul class="dropdown-menu-list">
+                              <li><a href="#">Industry Briefs</a></li>
+                <li><a href="#">Interviews</a></li>
+                <li><a href="#">Kings 24*7 Pause</a></li>
+                <li><a href="#">Guest Articles</a></li>
+                <li><a href="#">Marketing Initiative</a></li>
+            </ul>
+          </li>
+          <li class="dropdown-item">
+            <a href="#" class="nav-link dropdown-toggle" id="nav-media">Media <i data-lucide="chevron-down"></i></a>
+            <ul class="dropdown-menu-list">
+                              <li><a href="#">Television</a></li>
+                <li><a href="#">Digital</a></li>
+                <li><a href="#">OTT Streaming</a></li>
+                <li><a href="#">Social Media</a></li>
+                <li><a href="#">Print</a></li>
+                <li><a href="#">OOH</a></li>
+                <li><a href="#">Radio</a></li>
+                <li><a href="#">Cinema</a></li>
+            </ul>
+          </li>
+          <li class="dropdown-item">
+            <a href="#" class="nav-link dropdown-toggle" id="nav-more">More <i data-lucide="chevron-down"></i></a>
+            <ul class="dropdown-menu-list">
+                              <li><a href="#">The Sreekant Interview</a></li>
+                <li><a href="#">Creative Showcase</a></li>
+                <li><a href="#">Authors</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">About Us</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ─── ROW 4: Live Updates Strip ────────────────────────────── -->
+    <div class="live-updates-bar" id="live-updates-section">
+      <div class="live-label">
+        <span class="live-indicator-dot"></span>
+        <span>LIVE NOW</span>
+      </div>
+      <div class="live-ticker-wrapper">
+        <div class="live-ticker-content" id="live-ticker-text">
+          <a href="#" class="live-update-link" data-article-id="live-1">Tamil Nadu Assembly Updates</a>
+          <span class="live-bullet">•</span>
+          <a href="#" class="live-update-link" data-article-id="live-2">CSK vs RCB Highlights</a>
+          <span class="live-bullet">•</span>
+          <a href="#" class="live-update-link" data-article-id="live-3">Gold Price Today</a>
+          <span class="live-bullet">•</span>
+          <a href="#" class="live-update-link" data-article-id="live-4">Weather Alerts</a>
+          <span class="live-bullet">•</span>
+          <a href="#" class="live-update-link" data-article-id="live-5">Election Results</a>
+        </div>
+      </div>
+    </div>
+
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobile-nav-drawer">
+    <div class="drawer-header">
+      <a href="/" class="brand-logo">
+        <span class="logo-kings">KINGS</span>
+        <span class="logo-badge">24<span class="logo-cross">×</span>7</span>
+      </a>
+      <button class="action-btn" id="drawer-close-btn" aria-label="Close Menu">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+    <nav class="drawer-nav">
+      <ul>
+        <li><a href="#" class="drawer-link active">Home</a></li>
+        <li><a href="#" class="drawer-link">Tamil Nadu</a></li>
+        <li><a href="#" class="drawer-link">India</a></li>
+        <li><a href="#" class="drawer-link">World</a></li>
+        <li><a href="#" class="drawer-link">Politics</a></li>
+        <li><a href="#" class="drawer-link">Business</a></li>
+        <li><a href="#" class="drawer-link">Sports</a></li>
+        <li><a href="#" class="drawer-link">Videos</a></li>
+        <li><a href="#" class="drawer-link">Local News</a></li>
+        <li><a href="#" class="drawer-link">Cinema</a></li>
+        <li><a href="#" class="drawer-link">Technology</a></li>
+        <li><a href="#" class="drawer-link">Education</a></li>
+        <li><a href="#" class="drawer-link">Entertainment</a></li>
+        <li><a href="#" class="drawer-link">Health</a></li>
+        <li><a href="#" class="drawer-link">Lifestyle</a></li>
+        <li><a href="#" class="drawer-link">Photo Gallery</a></li>
+        <li><a href="#" class="drawer-link">Fact Check</a></li>
+        <li><a href="#" class="drawer-link">Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="drawer-overlay" id="mobile-drawer-overlay"></div>
+
+
+
+  <!-- Search Modal Overlay -->
+  <div class="search-modal" id="search-overlay">
+    <div class="search-modal-container">
+      <div class="search-input-wrapper">
+        <i data-lucide="search" class="search-modal-icon"></i>
+        <input type="text" placeholder="Search for news, videos, topics..." id="search-input" autofocus>
+        <button class="search-close-btn" id="search-close-btn"><i data-lucide="x"></i></button>
+      </div>
+      <div class="search-results-preview" id="search-preview">
+        <h4>Trending Searches</h4>
+        <ul>
+          <li><a href="#"><i data-lucide="trending-up"></i> Chennai Metro Route Map</a></li>
+          <li><a href="#"><i data-lucide="trending-up"></i> Tamil Nadu Gold Rate Today</a></li>
+          <li><a href="#"><i data-lucide="trending-up"></i> CSK vs RCB Scorecard</a></li>
+          <li><a href="#"><i data-lucide="trending-up"></i> Upcoming Movies Tamil</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Login Modal Overlay -->
+  <div class="login-modal" id="login-overlay">
+    <div class="login-modal-container">
+      <button class="modal-close-btn" id="login-close-btn"><i data-lucide="x"></i></button>
+      <div class="login-box">
+        <div class="login-header">
+          <span class="logo-kings">KINGS</span>
+          <span class="logo-badge">24<span class="logo-cross">×</span>7</span>
+          <h3>Welcome Back</h3>
+          <p>Sign in to customize your news feed and save articles.</p>
+        </div>
+        <form class="login-form" id="auth-form" onsubmit="event.preventDefault();">
+          <div class="form-group">
+            <label for="login-email">Email Address</label>
+            <input type="email" id="login-email" placeholder="name@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" placeholder="••••••••" required>
+          </div>
+          <div class="form-options">
+            <label class="remember-me">
+              <input type="checkbox"> Remember me
+            </label>
+            <a href="#" class="forgot-password">Forgot Password?</a>
+          </div>
+          <button type="submit" class="btn-primary" id="btn-signin">Sign In</button>
+        </form>
+        <div class="login-footer">
+          <p>Don't have an account? <a href="#" id="toggle-signup">Create Account</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notifications Drawer -->
+  <div class="notifications-drawer" id="notifications-drawer">
+    <div class="drawer-header">
+      <h3>Notifications</h3>
+      <button class="action-btn" id="notifications-close-btn"><i data-lucide="x"></i></button>
+    </div>
+    <div class="notifications-list">
+      <div class="notification-item unread">
+        <div class="noti-indicator"></div>
+        <div class="noti-content">
+          <p class="noti-text"><strong>BREAKING:</strong> Heavy rain alert issued for Chennai and adjacent districts for next 24 hours.</p>
+          <span class="noti-time">5 mins ago</span>
+        </div>
+      </div>
+      <div class="notification-item unread">
+        <div class="noti-indicator"></div>
+        <div class="noti-content">
+          <p class="noti-text"><strong>Sports:</strong> India clinches a thrilling last-ball win against Pakistan in the Asia Cup.</p>
+          <span class="noti-time">2 hours ago</span>
+        </div>
+      </div>
+      <div class="notification-item">
+        <div class="noti-content">
+          <p class="noti-text"><strong>Cinema:</strong> Thalapathy Vijay's next movie official title to be revealed tonight at 8 PM.</p>
+          <span class="noti-time">5 hours ago</span>
+        </div>
+      </div>
+    </div>
+    <div class="notifications-footer">
+      <a href="#" class="view-all-notifications">Mark all as read</a>
+    </div>
+  </div>
+  <div class="notifications-overlay" id="notifications-overlay"></div>
+
+  <!-- Main Content Wrapper -->
+  <main class="main-content">
+<style>
+.auth-page-container {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background-color: var(--bg-secondary);
+}
+.auth-box {
+    background-color: var(--bg-primary);
+    border-radius: 12px;
+    width: 100%;
+    max-width: 480px;
+    padding: 40px;
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--border-color);
+}
+.auth-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.auth-header h2 {
+    font-family: var(--font-display);
+    font-size: 24px;
+    color: var(--color-primary);
+    margin-bottom: 10px;
+}
+.auth-header p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+.auth-tabs {
+    display: flex;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 25px;
+}
+.auth-tab {
+    flex: 1;
+    text-align: center;
+    padding: 12px 0;
+    font-weight: 700;
+    color: var(--text-muted);
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    transition: var(--transition-smooth);
+}
+.auth-tab.active {
+    color: var(--color-primary);
+    border-bottom-color: var(--color-primary);
+}
+.auth-form-group {
+    margin-bottom: 18px;
+}
+.auth-form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 6px;
+    text-transform: uppercase;
+}
+.auth-form-group input, .auth-form-group select {
+    width: 100%;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 12px 14px;
+    font-size: 14px;
+    outline: none;
+    font-family: var(--font-primary);
+    background-color: transparent;
+    color: var(--text-main);
+}
+.auth-form-group input:focus, .auth-form-group select:focus {
+    border-color: var(--color-accent);
+}
+.auth-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+.auth-options a {
+    color: var(--color-gold);
+    font-weight: 600;
+}
+.auth-options a:hover {
+    text-decoration: underline;
+}
+.btn-auth {
+    width: 100%;
+    padding: 14px;
+    font-size: 15px;
+    font-weight: 700;
+    background-color: var(--color-primary);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: var(--transition-smooth);
+    margin-bottom: 15px;
+}
+.btn-auth:hover {
+    background-color: var(--color-accent);
+}
+.social-login-container {
+    margin-top: 25px;
+    text-align: center;
+}
+.social-login-divider {
+    position: relative;
+    margin-bottom: 20px;
+}
+.social-login-divider::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background-color: var(--border-color);
+    z-index: 1;
+}
+.social-login-divider span {
+    background-color: var(--bg-primary);
+    padding: 0 10px;
+    color: var(--text-muted);
+    font-size: 12px;
+    position: relative;
+    z-index: 2;
+}
+.btn-social {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background-color: transparent;
+    color: var(--text-main);
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: var(--transition-smooth);
+}
+.btn-social:hover {
+    background-color: var(--bg-secondary);
+}
+.btn-social i {
+    width: 18px;
+    height: 18px;
+}
+.hidden {
+    display: none;
+}
+.auth-switch-link {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+.auth-switch-link a {
+    color: var(--color-primary);
+    font-weight: 700;
+    cursor: pointer;
+}
+</style>
+
+<div class="auth-page-container">
+    <div class="auth-box">
+        <div class="auth-header">
+            <h2>Ultra Super Admin Login</h2>
+            <p>System-level administrative access.</p>
+        </div>
+        
+        <div id="form-login">
+            <form onsubmit="event.preventDefault(); alert('Super Admin Login successful'); window.location.href='/';">
+                <div class="auth-form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="superadmin@example.com" required>
+                </div>
+                <div class="auth-form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="••••••••" required>
+                </div>
+                <div class="auth-options" style="justify-content: flex-end;">
+                    <a href="#">Forgot Password?</a>
+                </div>
+                <button type="submit" class="btn-auth">Login</button>
+            </form>
+        </div>
+    </div>
+</div>
+</main>
+
+  <!-- Premium Dark Footer -->
+  <footer class="footer-container" id="site-footer">
+    <div class="footer-wrapper">
+      
+      <!-- Logo and Description Column -->
+      <div class="footer-column footer-about">
+        <a href="/" class="brand-logo footer-logo">
+          <span class="logo-kings">KINGS</span>
+          <span class="logo-badge">24<span class="logo-cross">×</span>7</span>
+        </a>
+        <p class="footer-desc">Kings 24×7 is your trusted source for breaking news, live updates, and detailed analysis from Tamil Nadu, India, and across the globe. Stay informed with our dedicated round-the-clock news coverage.</p>
+      </div>
+
+      <!-- Quick Links Column -->
+      <div class="footer-column">
+        <h4>QUICK LINKS</h4>
+        <ul class="main-nav-list">
+  <li><a href="#" class="nav-link active" id="nav-home">Home</a></li>
+  <li class="dropdown-item">
+    <a href="#" class="nav-link dropdown-toggle" id="nav-agencypro">Agencypro <i data-lucide="chevron-down"></i></a>
+    <ul class="dropdown-menu-list">
+      <!-- Dropdown items for Agencypro -->
+    </ul>
+  </li>
+  <li class="dropdown-item">
+    <a href="#" class="nav-link dropdown-toggle" id="nav-casestudies">Case Studies <i data-lucide="chevron-down"></i></a>
+    <ul class="dropdown-menu-list">
+      <!-- Dropdown items for Case Studies -->
+    </ul>
+  </li>
+  <li class="dropdown-item">
+    <a href="#" class="nav-link dropdown-toggle" id="nav-events">Events <i data-lucide="chevron-down"></i></a>
+    <ul class="dropdown-menu-list">
+      <!-- Dropdown items for Events -->
+    </ul>
+  </li>
+  <li class="dropdown-item">
+    <a href="#" class="nav-link dropdown-toggle" id="nav-news">News <i data-lucode="chevron-down"></i></a>
+    <ul class="dropdown-menu-list">
+      <!-- Dropdown items for News -->
+    </ul>
+  </li>
+  <li class="dropdown-item">
+    <a href="#" class="nav-link dropdown-toggle" id="nav-articles">Articles <i data-lucide="chevron-down"></i></a>
+    <ul class="dropdown-menu-list">
+      <!-- Dropdown items for Articles -->
+    </ul>
+  </li>
+  <li class="dropdown-item">
+    <a href="#" class="nav-link dropdown-toggle" id="nav-media">Media <i data-lucide="chevron-down"></i></a>
+    <ul class="dropdown-menu-list">
+      <!-- Dropdown items for Media -->
+    </ul>
+  </li>
+  <li class="dropdown-item">
+    <a href="#" class="nav-link dropdown-toggle" id="nav-more">More <i data-lucide="chevron-down"></i></a>
+    <ul class="dropdown-menu-list">
+      <!-- Dropdown items for More -->
+    </ul>
+  </li>
+</ul>
+      </div>
+
+      <!-- Categories Column -->
+      <div class="footer-column">
+        <h4>CATEGORIES</h4>
+        <div class="footer-categories-grid">
+          <ul>
+            <li><a href="#">Politics</a></li>
+            <li><a href="#">Sports</a></li>
+            <li><a href="#">Cinema</a></li>
+            <li><a href="#">Technology</a></li>
+          </ul>
+          <ul>
+            <li><a href="#">Business</a></li>
+            <li><a href="#">World</a></li>
+            <li><a href="#">Education</a></li>
+            <li><a href="#">Local News</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Social and App Links Column -->
+      <div class="footer-column footer-connect">
+        <h4>FOLLOW US</h4>
+        <div class="footer-social-icons">
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" aria-label="Twitter X">
+            <!-- Custom SVG for Twitter/X -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="x-logo-svg"><path d="M4 4l11.733 11.62h-3.733z"/><path d="M20 20L8.267 8.38h3.733z"/><path d="M4 20L20 4"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+        </div>
+        
+        <h4>DOWNLOAD APP</h4>
+        <div class="app-download-buttons">
+          <a href="#" class="app-btn store-play" id="playstore-link" title="Download on Google Play">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play Store">
+          </a>
+          <a href="#" class="app-btn store-apple" id="appstore-link" title="Download on App Store">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="App Store">
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Sub Footer Copyright -->
+    <div class="footer-bottom">
+      <p>&copy; 2026 Kings 24×7. All Rights Reserved. Designed with excellence.</p>
+    </div>
+  </footer>
+
+  <!-- Immersive Full-Screen Video Player -->
+  <div class="video-player-modal" id="immersive-player">
+    <div class="player-container">
+      
+      <!-- HTML5 Video element -->
+      <video id="player-video" src="" preload="metadata" playsinline></video>
+      
+      <!-- Overlay controls -->
+      <div class="player-controls-overlay" id="player-controls-overlay">
+        
+        <!-- Top Control Bar -->
+        <div class="player-top-bar">
+          <div class="player-title-info">
+            <span class="logo-kings">KINGS</span>
+            <span class="logo-badge">24<span class="logo-cross">×</span>7</span>
+            <span class="player-video-title" id="player-video-title">Video Title</span>
+          </div>
+          <button class="player-close-btn" id="player-close-btn" aria-label="Exit Player">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+
+        <!-- Middle Play State Indicator -->
+        <div class="player-middle-action" id="player-middle-action">
+          <i data-lucide="play" id="player-middle-icon"></i>
+        </div>
+
+        <!-- Bottom Control Bar -->
+        <div class="player-bottom-bar">
+          
+          <!-- Progress Bar Row -->
+          <div class="progress-container" id="player-progress-container">
+            <div class="progress-track">
+              <div class="progress-buffered" id="player-progress-buffered"></div>
+              <div class="progress-play" id="player-progress-play"></div>
+              <div class="progress-handle" id="player-progress-handle"></div>
+            </div>
+          </div>
+
+          <!-- Actions Row -->
+          <div class="player-actions-row">
+            
+            <div class="actions-left">
+              <!-- Play / Pause -->
+              <button class="control-btn" id="player-play-btn" aria-label="Play">
+                <i data-lucide="play" id="player-play-icon"></i>
+              </button>
+              
+              <!-- Skip 10s back -->
+              <button class="control-btn" id="player-rewind-btn" aria-label="Rewind 10 seconds" title="-10s">
+                <i data-lucide="rotate-ccw"></i>
+              </button>
+
+              <!-- Skip 10s forward -->
+              <button class="control-btn" id="player-forward-btn" aria-label="Forward 10 seconds" title="+10s">
+                <i data-lucide="rotate-cw"></i>
+              </button>
+              
+              <!-- Volume Area -->
+              <div class="volume-container">
+                <button class="control-btn" id="player-volume-btn" aria-label="Mute">
+                  <i data-lucide="volume-2" id="player-volume-icon"></i>
+                </button>
+                <input type="range" class="volume-slider" id="player-volume-slider" min="0" max="1" step="0.05" value="1">
+              </div>
+
+              <!-- Time display -->
+              <span class="time-display">
+                <span id="player-time-current">00:00</span> / <span id="player-time-duration">00:00</span>
+              </span>
+            </div>
+
+            <div class="actions-right">
+              
+              <!-- Quality Selector -->
+              <div class="quality-selector-container">
+                <button class="control-btn quality-btn" id="player-quality-btn" aria-label="Video Quality">
+                  <span id="quality-label">1080p</span> <i data-lucide="settings" class="settings-gear-icon"></i>
+                </button>
+                <div class="quality-dropdown" id="player-quality-dropdown">
+                  <ul>
+                    <li class="quality-option active" data-quality="1080p">1080p (FHD) <i data-lucide="check" class="check-icon"></i></li>
+                    <li class="quality-option" data-quality="720p">720p (HD) <i data-lucide="check" class="check-icon"></i></li>
+                    <li class="quality-option" data-quality="480p">480p (SD) <i data-lucide="check" class="check-icon"></i></li>
+                    <li class="quality-option" data-quality="auto">Auto <i data-lucide="check" class="check-icon"></i></li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Fullscreen Toggle -->
+              <button class="control-btn" id="player-fullscreen-btn" aria-label="Toggle Fullscreen">
+                <i data-lucide="maximize" id="player-fullscreen-icon"></i>
+              </button>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Unused article viewer modal removed -->
+
+  <!-- Mobile Bottom Navigation Bar -->
+  <nav class="mobile-bottom-nav">
+    <a href="#" class="mobile-nav-item active" id="m-nav-home">
+      <i data-lucide="home"></i>
+      <span>Home</span>
+    </a>
+    <a href="#" class="mobile-nav-item" id="m-nav-videos">
+      <i data-lucide="video"></i>
+      <span>Videos</span>
+    </a>
+    <a href="#" class="mobile-nav-item" id="m-nav-live">
+      <div class="live-dot-nav"><span class="nav-dot"></span></div>
+      <span>Live</span>
+    </a>
+    <a href="#" class="mobile-nav-item" id="m-nav-alerts">
+      <i data-lucide="bell"></i>
+      <span>Alerts</span>
+    </a>
+    <a href="#" class="mobile-nav-item" id="m-nav-profile">
+      <i data-lucide="user"></i>
+      <span>Profile</span>
+    </a>
+  </nav>
+
+  <!-- Scripts -->
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
